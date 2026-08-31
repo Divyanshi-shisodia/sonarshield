@@ -1,0 +1,20 @@
+# SONARSHIELD requirements
+# CPU-compatible, deployable on Streamlit Community Cloud as-is.
+
+streamlit>=1.32
+numpy>=1.24,<2.0
+opencv-python-headless>=4.9
+pandas>=2.0
+plotly>=5.18
+folium>=0.15
+streamlit-folium>=0.20
+Pillow>=10.0
+
+# Optional: only needed for CUSTOM MODEL MODE (real YOLO-Seg inference).
+# The app runs fine WITHOUT these -- it automatically falls back to
+# Demonstration / Sample Inference mode if they are missing or if
+# models/sonar_model.pt is not present. If installing torch/ultralytics
+# causes issues on your deployment target, simply remove these two lines
+# and keep the rest -- SONARSHIELD will run in demo mode.
+ultralytics>=8.1
+torch>=2.1
